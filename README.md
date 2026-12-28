@@ -1,4 +1,4 @@
-![Abdullah Aba Al-Khail • Jordan](./assets/jordan.svg)
+![Abdullah Aba Al-Khail • Jordan](./assets/jordan-banner.svg)
 
 I'm a Computer Science student at **Mutah University** in Jordan. I build cybersecurity labs in Python to explore how investigators reconstruct incidents and how auditors check whether security controls work.
 
