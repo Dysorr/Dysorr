@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title">
-  <title id="title">Abdullah Aba Al-Khail · Madaba, Jordan</title>
+  <title id="title">Abdullah Aba Al-Khail · Jordan</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".35">
       <stop stop-color="#0b2236"/><stop offset=".48" stop-color="#10374a"/><stop offset=".74" stop-color="#705566"/><stop offset="1" stop-color="#e98e64"/>
@@ -26,7 +26,7 @@
     <g font-family="Segoe UI, DejaVu Sans, sans-serif">
       <text x="54" y="110" font-size="49" font-weight="700" fill="#fff6e6">Abdullah Aba Al-Khail</text>
       <path stroke="#efa771" stroke-width="3" d="M57 153h45"/>
-      <text x="120" y="160" font-size="20" font-weight="600" letter-spacing="4" fill="#ffd8ac">MADABA, JORDAN</text>
+      <text x="120" y="160" font-size="20" font-weight="600" letter-spacing="4" fill="#ffd8ac">JORDAN</text>
     </g>
   </g>
 </svg>
